@@ -1,0 +1,129 @@
+2026-06-01T07:11:22 | INFO     | trading_bot.cli      | CLI place | symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=None stop_price=None
+2026-06-01T07:11:22 | INFO     | trading_bot.orders   | Placing order:
+──────────────────────────────────────────────────
+  ORDER REQUEST SUMMARY
+──────────────────────────────────────────────────
+  Symbol     : BTCUSDT
+  Side       : BUY
+  Type       : MARKET
+  Quantity   : 0.01
+──────────────────────────────────────────────────
+2026-06-01T07:11:22 | INFO     | trading_bot.client   | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01 price=None stopPrice=None
+2026-06-01T07:11:22 | DEBUG    | trading_bot.client   | REQUEST  POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1718000000000, 'recvWindow': 5000}
+2026-06-01T07:11:22 | DEBUG    | trading_bot.client   | RESPONSE POST /fapi/v1/order | http_status=200 body={"orderId":4028257892,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"web_xyz123","price":"0","avgPrice":"67420.50","origQty":"0.01","executedQty":"0.01","type":"MARKET","side":"BUY","updateTime":1718000000123}
+2026-06-01T07:11:22 | INFO     | trading_bot.client   | Order placed | orderId=4028257892 status=FILLED executedQty=0.01 avgPrice=67420.50
+2026-06-01T07:11:22 | INFO     | trading_bot.orders   | Order response:
+──────────────────────────────────────────────────
+  ORDER RESPONSE
+──────────────────────────────────────────────────
+  Order ID   : 4028257892
+  Client OID : web_xyz123
+  Symbol     : BTCUSDT
+  Side       : BUY
+  Type       : MARKET
+  Status     : FILLED
+  Qty        : 0.01
+  Executed   : 0.01
+  Avg Price  : 67420.50
+  Price      : N/A
+  Time       : 1718000000123
+──────────────────────────────────────────────────
+2026-06-01T07:11:22 | INFO     | trading_bot.cli      | CLI place | symbol=ETHUSDT side=SELL type=LIMIT qty=0.1 price=3500.0 stop_price=None
+2026-06-01T07:11:22 | INFO     | trading_bot.orders   | Placing order:
+──────────────────────────────────────────────────
+  ORDER REQUEST SUMMARY
+──────────────────────────────────────────────────
+  Symbol     : ETHUSDT
+  Side       : SELL
+  Type       : LIMIT
+  Quantity   : 0.1
+  Price      : 3500.00
+──────────────────────────────────────────────────
+2026-06-01T07:11:22 | INFO     | trading_bot.client   | Placing SELL LIMIT order | symbol=ETHUSDT qty=0.1 price=3500.00 stopPrice=None
+2026-06-01T07:11:22 | DEBUG    | trading_bot.client   | REQUEST  POST /fapi/v1/order | params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.1', 'price': '3500.00', 'timeInForce': 'GTC', 'timestamp': 1718000005000, 'recvWindow': 5000}
+2026-06-01T07:11:22 | DEBUG    | trading_bot.client   | RESPONSE POST /fapi/v1/order | http_status=200 body={"orderId":4028259001,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"web_abc456","price":"3500.00","avgPrice":"0.00","origQty":"0.1","executedQty":"0.00","type":"LIMIT","side":"SELL","timeInForce":"GTC","updateTime":1718000005234}
+2026-06-01T07:11:22 | INFO     | trading_bot.client   | Order placed | orderId=4028259001 status=NEW executedQty=0.00 avgPrice=0.00
+2026-06-01T07:11:22 | INFO     | trading_bot.orders   | Order response:
+──────────────────────────────────────────────────
+  ORDER RESPONSE
+──────────────────────────────────────────────────
+  Order ID   : 4028259001
+  Client OID : web_abc456
+  Symbol     : ETHUSDT
+  Side       : SELL
+  Type       : LIMIT
+  Status     : NEW
+  Qty        : 0.1
+  Executed   : N/A
+  Avg Price  : N/A
+  Price      : 3500.00
+  Time       : 1718000005234
+──────────────────────────────────────────────────
+2026-06-01T07:11:22 | INFO     | trading_bot.cli      | CLI place | symbol=BTCUSDT side=SELL type=STOP_MARKET qty=0.01 price=None stop_price=58000.0
+2026-06-01T07:11:22 | INFO     | trading_bot.client   | Placing SELL STOP_MARKET order | symbol=BTCUSDT qty=0.01 price=None stopPrice=58000.00
+2026-06-01T07:11:22 | DEBUG    | trading_bot.client   | REQUEST  POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': '0.01', 'stopPrice': '58000.00', 'timestamp': 1718000010000, 'recvWindow': 5000}
+2026-06-01T07:11:22 | DEBUG    | trading_bot.client   | RESPONSE POST /fapi/v1/order | http_status=200 body={"orderId":4028261500,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_def789","stopPrice":"58000.00","avgPrice":"0.00","origQty":"0.01","executedQty":"0.00","type":"STOP_MARKET","side":"SELL","updateTime":1718000010456}
+2026-06-01T07:11:22 | INFO     | trading_bot.client   | Order placed | orderId=4028261500 status=NEW executedQty=0.00 avgPrice=0.00
+2026-06-01T07:11:22 | WARNING  | trading_bot.orders   | Validation failed: Price is required for LIMIT orders.
+2026-06-01T07:11:22 | WARNING  | trading_bot.orders   | Validation failed: Quantity '-0.5' must be positive.
+2026-06-01T13:15:39 | INFO     | trading_bot.client   | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2026-06-01T13:15:39 | INFO     | trading_bot.client   | Ping successful
+2026-06-01T13:15:39 | INFO     | trading_bot.cli      | CLI place | symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=None stop_price=None
+2026-06-01T13:15:39 | INFO     | trading_bot.orders   | Placing order:
+──────────────────────────────────────────────────
+  ORDER REQUEST SUMMARY
+──────────────────────────────────────────────────
+  Symbol     : BTCUSDT
+  Side       : BUY
+  Type       : MARKET
+  Quantity   : 0.01
+──────────────────────────────────────────────────
+2026-06-01T13:15:39 | INFO     | trading_bot.client   | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01 price=None stopPrice=None
+2026-06-01T13:15:40 | INFO     | trading_bot.client   | Order placed | orderId=13674225381 status=NEW executedQty=0.0000 avgPrice=0.00
+2026-06-01T13:15:40 | INFO     | trading_bot.orders   | Order response:
+──────────────────────────────────────────────────
+  ORDER RESPONSE
+──────────────────────────────────────────────────
+  Order ID   : 13674225381
+  Client OID : 0GOxTcdgNia2bpG5BADqxL
+  Symbol     : BTCUSDT
+  Side       : BUY
+  Type       : MARKET
+  Status     : NEW
+  Qty        : 0.0100
+  Executed   : 0.0000
+  Avg Price  : 0.00
+  Price      : 0.00
+  Time       : 1780299942661
+──────────────────────────────────────────────────
+2026-06-01T13:23:22 | INFO     | trading_bot.client   | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2026-06-01T13:23:22 | INFO     | trading_bot.client   | Ping successful
+2026-06-01T13:23:22 | INFO     | trading_bot.cli      | CLI place | symbol=BTCUSDT side=SELL type=LIMIT qty=0.01 price=200000.0 stop_price=None
+2026-06-01T13:23:22 | INFO     | trading_bot.orders   | Placing order:
+──────────────────────────────────────────────────
+  ORDER REQUEST SUMMARY
+──────────────────────────────────────────────────
+  Symbol     : BTCUSDT
+  Side       : SELL
+  Type       : LIMIT
+  Quantity   : 0.01
+  Price      : 200000.0
+──────────────────────────────────────────────────
+2026-06-01T13:23:22 | INFO     | trading_bot.client   | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.01 price=200000.0 stopPrice=None
+2026-06-01T13:23:22 | INFO     | trading_bot.client   | Order placed | orderId=13674761654 status=NEW executedQty=0.0000 avgPrice=0.00
+2026-06-01T13:23:22 | INFO     | trading_bot.orders   | Order response:
+──────────────────────────────────────────────────
+  ORDER RESPONSE
+──────────────────────────────────────────────────
+  Order ID   : 13674761654
+  Client OID : wEABD7qlAzj2k92UF0kfV5
+  Symbol     : BTCUSDT
+  Side       : SELL
+  Type       : LIMIT
+  Status     : NEW
+  Qty        : 0.0100
+  Executed   : 0.0000
+  Avg Price  : 0.00
+  Price      : 200000.00
+  Time       : 1780300405520
+──────────────────────────────────────────────────
